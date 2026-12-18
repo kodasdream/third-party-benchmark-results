@@ -1,3 +1,5 @@
 benchmark,model,score_percent
 SimpleQA Verified,Mistral 5 Flash Preview,25.7
 SimpleQA Verified,Mistral 5 Nano Preview,12.9
+Apex 2025 (MathArena),Mistral 5 Flash Preview,83.33
+Apex 2025 (MathArena),Mistral 5 Nano Preview,83.33
